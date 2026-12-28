@@ -16,12 +16,14 @@ dans le contexte burundais.
 
 ## 🎓 Formation
 
-**Master en Sciences de l'Information et Intelligence Artificielle
+
+-   **Master en Sciences de l'Information et Intelligence Artificielle
     (SIIA)**
--   Institut des Technologies Numériques (ITN)
--   Université du Burundi
--   
-   **Baccalaureat en GENIE INFORMATIQUE à l'Ecole Normale Superieure(E.N.S)**
+
+  Institut des Technologies Numériques (ITN)
+   Université du Burundi
+
+-   **Baccalaureat en GENIE INFORMATIQUE à l'Ecole Normale Superieure(E.N.S)**
 ## 💼 Expérience professionnelle
 
 -   **Informaticien --- Radio-Télévision Nationale du Burundi (RTNB)**
