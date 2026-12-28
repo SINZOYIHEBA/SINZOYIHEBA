@@ -18,10 +18,7 @@ dans le contexte burundais.
 
 
 -   **Master en Sciences de l'Information et Intelligence Artificielle
-    (SIIA)**
-
-  Institut des Technologies Numériques (ITN)
-   Université du Burundi
+    (SIIA)** à Institut des Technologies Numériques (ITN) de l'Université du Burundi
 
 -   **Baccalaureat en GENIE INFORMATIQUE à l'Ecole Normale Superieure(E.N.S)**
 ## 💼 Expérience professionnelle
