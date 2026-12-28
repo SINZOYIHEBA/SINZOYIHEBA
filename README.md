@@ -1,6 +1,6 @@
 # 👋 Bonjour, je suis Anicet SINZOYIHEBA
 
-### Informaticien \| Etudiant en Master SIIA \| Passionné d'IA et de technologies émergentes
+### Informaticien \| Etudiant en Master SCIENCES DE L'INFORMATION ET INTELLIGENCE ARTIFICIELLE depuis Decembre 2025\| Passionné d'IA et de technologies émergentes
 
 Je suis un informaticien burundais, actuellement en Master en **Sciences
 de l'Information et Intelligence Artificielle (SIIA)** à l'Institut des
@@ -16,11 +16,11 @@ dans le contexte burundais.
 
 ## 🎓 Formation
 
--   **Master en Sciences de l'Information et Intelligence Artificielle
+**Master en Sciences de l'Information et Intelligence Artificielle
     (SIIA)**
 -   Institut des Technologies Numériques (ITN)
 -   Université du Burundi
-
+   **Baccalaureat en GENIE INFORMATIQUE à l'Ecole Normale Superieure(E.N.S)**
 ## 💼 Expérience professionnelle
 
 -   **Informaticien --- Radio-Télévision Nationale du Burundi (RTNB)**
