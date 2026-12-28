@@ -20,6 +20,7 @@ dans le contexte burundais.
     (SIIA)**
 -   Institut des Technologies Numériques (ITN)
 -   Université du Burundi
+-   
    **Baccalaureat en GENIE INFORMATIQUE à l'Ecole Normale Superieure(E.N.S)**
 ## 💼 Expérience professionnelle
 
