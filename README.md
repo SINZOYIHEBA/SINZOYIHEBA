@@ -1,6 +1,6 @@
 # 👋 Bonjour, je suis Anicet SINZOYIHEBA
 
-### Informaticien \| Étudiant en Master SIIA \| Passionné d'IA et de technologies émergentes
+### Informaticien \| Etudiant en Master SIIA \| Passionné d'IA et de technologies émergentes
 
 Je suis un informaticien burundais, actuellement en Master en **Sciences
 de l'Information et Intelligence Artificielle (SIIA)** à l'Institut des
@@ -28,7 +28,7 @@ dans le contexte burundais.
 ## 🛠️ Compétences et technologies
 
 -   **Langages et développement :** Java, PHP, Python
--   **Bases de données :** MySQL
+-   **Bases de données :** MySQL,PostgreSql,Oracle
 -   **Domaines techniques :** développement web, traitement des données
     et intelligence artificielle
 -   **Technologies émergentes :** Blockchain et Internet des objets
